@@ -1,0 +1,7 @@
+/* Hide "Microphone muted by system" banner/toast in Google Meet */
+
+/* Target the notification bar that appears at the top */
+div[data-error-type="microphone-muted-by-system"],
+div[data-error-type="mic-muted-by-system"] {
+  display: none !important;
+}
